@@ -6,11 +6,11 @@ setCps(100/60/4)
 samples('github:switchangel/breaks')
 
 $: s("bd").n(10)
-.beat("0 6 10", 16)
+.beat("0, 6, 10", 16)
 
 
 $: s("sd").n(2)
-.beat("4 7 12", 16)
+.beat("4, 7, 12", 16)
 
 
 $: s("white!8")
@@ -30,12 +30,14 @@ $:n("[7@6 5]").s("gm_choir_aahs").scale("<C1:major C1:major>")
 $:n("[< ~ 7> 7 9 8 3@2 4 3]/4").s("gm_trumpet").scale("<C3:major F3:major>")
 .early(0.01).gain(1.6).room(1).phaser(2)
 
-$:n("[7 3 2 1 4 2 1 0]/2").s("piano").scale("<C7:major F7:major>")
-.room(.2).gain(1.5)
+$:n("[7 3 2 1 4 2 1 0]/1.5").s("piano").scale("<C5:major F5:major>/2")
+.room(.2).gain(1)
+
+$:n("[7 3 2 1 4 2 1 0]/1.5").s("piano").scale("<C4:major F4:major>/2")
+.room(.2).gain(1)
 
 $:n("[1 3 4 5, 9 7 3 2]*4").s("folkharp").scale("<C4:major F4:major>")
 .room(.5).gain(1)
-
 
 
 
