@@ -1,5 +1,5 @@
 ## about
-I used a combination of classic sine, square, and sawtooth waves paired with synth pads and drumkits to create a nostalgic chiptune sound.
+chiptune?!
 
 ## listen
 
